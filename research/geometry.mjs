@@ -4,7 +4,7 @@
 // from OpenStreetMap (the Charadros by its older Sechri channel, without the
 // post-medieval Kenourio Rema), the hillsides from the elevation, and the
 // modern works to leave out of the relief. Each is simplified to about 20 m.
-//   node research/geometry.mjs > /tmp/geometry.yaml
+//   node research/geometry.mjs   (assemble.mjs runs it, into downloads/geometry.yaml)
 // Prints one YAML flow line per outline, named, to paste into battle.yaml.
 import { contours } from 'd3-contour';
 import { execFileSync } from 'node:child_process';

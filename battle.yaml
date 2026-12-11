@@ -483,7 +483,7 @@ units:
   - id: ships-1
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -496,7 +496,7 @@ units:
   - id: ships-2
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -509,7 +509,7 @@ units:
   - id: ships-3
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -522,7 +522,7 @@ units:
   - id: ships-4
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -535,7 +535,7 @@ units:
   - id: ships-5
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -548,7 +548,7 @@ units:
   - id: ships-6
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -561,7 +561,7 @@ units:
   - id: ships-7
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -574,7 +574,7 @@ units:
   - id: ships-8
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -587,7 +587,7 @@ units:
   - id: ships-9
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -600,7 +600,7 @@ units:
   - id: ships-10
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -613,7 +613,7 @@ units:
   - id: ships-11
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -626,7 +626,7 @@ units:
   - id: ships-12
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -639,7 +639,7 @@ units:
   - id: ships-13
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -652,7 +652,7 @@ units:
   - id: ships-14
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -665,7 +665,7 @@ units:
   - id: ships-15
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:
@@ -678,7 +678,7 @@ units:
   - id: ships-16
     side: persians
     name: "Persian ships"
-    short: "Ships"
+    named: false
     type: galley
     echelon: 
     track:

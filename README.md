@@ -65,5 +65,7 @@ traced: `research/README.md`.
 Made from [waw-battle-template](https://github.com/matsakelarsson/waw-battle-template):
 its README tells the `battle.yaml` format and BATTLES.md how battle sites
 work. `npm install`, `npm test`, `npm run build`, `node tools/serve.mjs`.
+`battle.yaml` is made from `research/battle.in.yaml` and `research/units.mjs`
+by `node research/assemble.mjs` (research/README.md): edit those, not it.
 
 GPL-3.0 (LICENSE).
