@@ -2,16 +2,21 @@
 // setting, haze, the smoke of the guns and of anything burning. All of it
 // follows from the minute shown, so the dial can be turned either way and the
 // smoke is always the same at the same minute. Gun smoke rises wherever a unit
-// that fires is engaged; the light follows the height of the sun, worked out
-// from the date and place; the weather (battle.yaml "weather") gives haze over
-// the day, how much cloud let the sun through, the wind if it is known, and fires.
-import { trackAt } from './battle-time.js';
+// that fires is engaged, in battles from 1300 on; the light follows the height
+// of the sun, worked out from the date and place; the weather (battle.yaml
+// "weather") gives haze over the day, how much cloud let the sun through, the
+// wind if it is known, and fires.
+import { dayNumber, trackAt } from './battle-time.js';
 
 const FIRING = { infantry: 1, musketeers: 1, pike: 0.4, dragoons: 0.7, cavalry: 0.25, artillery: 2.4, ship: 2, armour: 1 };
 const STEP = 2;          // minutes between puffs
 const LIFE = 55;         // minutes a puff of gun smoke lasts
 const FIRE_LIFE = 45;    // and a puff from a fire
 const PALL = 90;         // minutes the pall over long fighting lingers
+const FIRST_GUNS = 1300; // no gun smoke in battles older than this: guns came to European battle in the 14th century
+
+/** Whether the battle was fought with guns, and so has gun smoke. */
+export const hasGuns = (battle) => parseInt(battle.day, 10) >= FIRST_GUNS;
 
 // A soft round puff, drawn once per colour.
 const sprites = new Map();
@@ -75,6 +80,7 @@ export function drawSmoke(mainCtx, cam, battle, m, col) {
 
 function paintSmoke(ctx, cam, battle, m, col, LOW) {
   const weather = battle.weather || {};
+  const guns = hasGuns(battle);
   const [dx, dy] = drift(weather);
   const gun = puff(col.dark ? 'rgba(170,170,165,0.9)' : 'rgba(244,243,240,0.95)');
   const dark = puff(col.dark ? 'rgba(95,90,85,0.9)' : 'rgba(120,112,104,0.9)');
@@ -106,7 +112,7 @@ function paintSmoke(ctx, cam, battle, m, col, LOW) {
   // linger over the lines, the smoke the eyewitnesses saw (and in which, at
   // Lützen, the King lost his way): one every 5 minutes a unit is engaged,
   // cavalry with its pistols and carbines included.
-  for (const u of battle.units) {
+  for (const u of guns ? battle.units : []) {
     const fire = FIRING[u.type];
     if (!fire) continue;
     const sp = engagedSpans(u);
@@ -125,7 +131,7 @@ function paintSmoke(ctx, cam, battle, m, col, LOW) {
   }
   // Gun smoke: puffs along the front of every unit that fires, while engaged,
   // growing and thinning as they drift.
-  for (const u of battle.units) {
+  for (const u of guns ? battle.units : []) {
     const fire = FIRING[u.type];
     if (!fire) continue;
     const sp = engagedSpans(u);
@@ -278,9 +284,7 @@ export function lightAt(battle, m) {
  * good to a few minutes of time.
  */
 export function sunAt(day, [lon, lat], m, utc = lon / 15) {
-  const [Y, M, D] = day.split('-').map(Number), r = Math.PI / 180;
-  const a = Math.floor((14 - M) / 12), y = Y + 4800 - a, mo = M + 12 * a - 3;   // Gregorian day number
-  const jd = D + Math.floor((153 * mo + 2) / 5) + 365 * y + Math.floor(y / 4) - Math.floor(y / 100) + Math.floor(y / 400) - 32045 - 0.5 + (m / 60 - utc) / 24;
+  const r = Math.PI / 180, jd = dayNumber(day) - 0.5 + (m / 60 - utc) / 24;
   const T = (jd - 2451545) / 36525, om = (125.04 - 1934.136 * T) * r;
   const L0 = 280.46646 + T * (36000.76983 + T * 0.0003032), Ma = (357.52911 + T * (35999.05029 - 0.0001537 * T)) * r;
   const C = Math.sin(Ma) * (1.914602 - T * (0.004817 + 0.000014 * T)) + Math.sin(2 * Ma) * (0.019993 - 0.000101 * T) + Math.sin(3 * Ma) * 0.000289;

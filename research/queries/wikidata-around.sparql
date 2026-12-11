@@ -1,0 +1,13 @@
+# Wikidata items within 11 km of the plain of Marathon, with coordinates,
+# English and Greek labels, what they are, and Pleiades ids where given.
+SELECT ?item ?en ?el ?coord ?instLabel ?pleiades WHERE {
+  SERVICE wikibase:around {
+    ?item wdt:P625 ?coord .
+    bd:serviceParam wikibase:center "Point(23.985 38.13)"^^geo:wktLiteral .
+    bd:serviceParam wikibase:radius "11" .
+  }
+  OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en) = "en") }
+  OPTIONAL { ?item rdfs:label ?el FILTER(LANG(?el) = "el") }
+  OPTIONAL { ?item wdt:P31 ?inst . ?inst rdfs:label ?instLabel FILTER(LANG(?instLabel) = "en") }
+  OPTIONAL { ?item wdt:P1584 ?pleiades }
+}

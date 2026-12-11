@@ -33,8 +33,8 @@ export const ECHELONS = {
   flight: '·', wing: '··',
 };
 
-/** What a unit may be doing; each is drawn differently. */
-export const UNIT_STATES = ['formed', 'moving', 'engaged', 'routed', 'destroyed'];
+/** What a unit may be doing; each is drawn differently, and a unit `gone` from the field (marched off, or aboard ship) is not drawn. */
+export const UNIT_STATES = ['formed', 'moving', 'engaged', 'routed', 'destroyed', 'gone'];
 
 /** What can happen to a person. */
 export const PERSON_EVENTS = ['wounded', 'killed', 'captured', 'command', 'arrives', 'leaves', 'action'];
@@ -69,6 +69,7 @@ export const GROUND_KINDS = {
   woods: { name: 'Woods', text: 'Woodland: no room for formed troops.' },
   vineyard: { name: 'Vineyard', text: 'Vines on stakes: an obstacle to formed troops.' },
   pond: { name: 'Pond', text: 'Standing water: impassable.' },
+  sand: { name: 'Sand', text: 'Beach and dunes: loose, tiring going; ships could be drawn up on it.' },
 };
 
 /** Elevation landforms added to the smoothed base (tools/terrain.mjs). */
