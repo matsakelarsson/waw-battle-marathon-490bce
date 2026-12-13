@@ -60,8 +60,8 @@ units:
     echelon: regiment
     strength: 1000
     track:
-      - { t: "-490-09-12T04:30", at: [23.96721, 38.11442], facing: 30, frontage_m: 56, depth_m: 30, state: formed, note: "In camp by the Herakleion. Herodotus 6.111: the Plataeans held the left wing." }
-      - { t: "-490-09-12T05:30", at: [23.96721, 38.11442], frontage_m: 56, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.96669, 38.11465], facing: 30, frontage_m: 56, depth_m: 30, state: formed, note: "In camp by the Herakleion. Herodotus 6.111: the Plataeans held the left wing." }
+      - { t: "-490-09-12T05:30", at: [23.96669, 38.11465], facing: 30, frontage_m: 56, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.96542, 38.11731], facing: 30, frontage_m: 112, depth_m: 12, state: formed, note: "On a wing, strong in numbers (Herodotus 6.111); eight ranks or more is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.96542, 38.11731], facing: 30, frontage_m: 112, depth_m: 12, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.97334, 38.12816], facing: 30, frontage_m: 112, depth_m: 12, state: engaged, note: "At grips with the Persian line." }
@@ -69,12 +69,12 @@ units:
       - { t: "-490-09-12T07:30", at: [23.97334, 38.12816], facing: 120, frontage_m: 112, depth_m: 12, state: moving, note: "Wheeling in on the Persian centre (Herodotus 6.113)." }
       - { t: "-490-09-12T07:55", at: [23.97226, 38.12059], facing: 120, frontage_m: 101, depth_m: 12, state: engaged, note: "On the flank of the Persians and Sakai who broke the centre." }
       - { t: "-490-09-12T08:35", at: [23.97226, 38.12059], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.98313, 38.13472], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.01877, 38.13751], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.98313, 38.13472], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.01877, 38.13751], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.01952, 38.13703], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.01952, 38.13703], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.01952, 38.13703], frontage_m: 60, depth_m: 30, state: moving, note: "Back to the camp." }
-      - { t: "-490-09-12T11:30", at: [23.97999, 38.13043], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.97887, 38.13094], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.96807, 38.11548], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: hippothontis
     side: greeks
@@ -84,8 +84,8 @@ units:
     echelon: regiment
     strength: 900
     track:
-      - { t: "-490-09-12T04:30", at: [23.96768, 38.1142], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
-      - { t: "-490-09-12T05:30", at: [23.96768, 38.1142], frontage_m: 51, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.96723, 38.1144], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
+      - { t: "-490-09-12T05:30", at: [23.96723, 38.1144], facing: 30, frontage_m: 51, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.96647, 38.11683], facing: 30, frontage_m: 101, depth_m: 12, state: formed, note: "On a wing, strong in numbers (Herodotus 6.111); eight ranks or more is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.96647, 38.11683], facing: 30, frontage_m: 101, depth_m: 12, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.9744, 38.12768], facing: 30, frontage_m: 101, depth_m: 12, state: engaged, note: "At grips with the Persian line." }
@@ -93,12 +93,12 @@ units:
       - { t: "-490-09-12T07:30", at: [23.9744, 38.12768], facing: 120, frontage_m: 101, depth_m: 12, state: moving, note: "Wheeling in on the Persian centre (Herodotus 6.113)." }
       - { t: "-490-09-12T07:55", at: [23.97291, 38.12149], facing: 120, frontage_m: 101, depth_m: 12, state: engaged, note: "On the flank of the Persians and Sakai who broke the centre." }
       - { t: "-490-09-12T08:35", at: [23.97291, 38.12149], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.98365, 38.13448], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.01939, 38.1378], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.98365, 38.13448], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.01939, 38.1378], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.02071, 38.13755], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.02071, 38.13755], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.02071, 38.13755], frontage_m: 60, depth_m: 30, state: moving, note: "Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed." }
-      - { t: "-490-09-12T11:30", at: [23.98052, 38.13019], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.97955, 38.13063], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.9687, 38.11519], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: kekropis
     side: greeks
@@ -108,8 +108,8 @@ units:
     echelon: regiment
     strength: 900
     track:
-      - { t: "-490-09-12T04:30", at: [23.96813, 38.11399], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
-      - { t: "-490-09-12T05:30", at: [23.96813, 38.11399], frontage_m: 51, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.96775, 38.11417], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
+      - { t: "-490-09-12T05:30", at: [23.96775, 38.11417], facing: 30, frontage_m: 51, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.96747, 38.11638], facing: 30, frontage_m: 101, depth_m: 12, state: formed, note: "On a wing, strong in numbers (Herodotus 6.111); eight ranks or more is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.96747, 38.11638], facing: 30, frontage_m: 101, depth_m: 12, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.97539, 38.12722], facing: 30, frontage_m: 101, depth_m: 12, state: engaged, note: "At grips with the Persian line." }
@@ -117,12 +117,12 @@ units:
       - { t: "-490-09-12T07:30", at: [23.97539, 38.12722], facing: 120, frontage_m: 101, depth_m: 12, state: moving, note: "Wheeling in on the Persian centre (Herodotus 6.113)." }
       - { t: "-490-09-12T07:55", at: [23.97357, 38.12238], facing: 120, frontage_m: 101, depth_m: 12, state: engaged, note: "On the flank of the Persians and Sakai who broke the centre." }
       - { t: "-490-09-12T08:35", at: [23.97357, 38.12238], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.98415, 38.13425], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.01999, 38.13806], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.98415, 38.13425], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.01999, 38.13806], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.02185, 38.13804], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.02185, 38.13804], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.02185, 38.13804], frontage_m: 60, depth_m: 30, state: moving, note: "Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed." }
-      - { t: "-490-09-12T11:30", at: [23.98102, 38.12996], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.9802, 38.13033], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.9693, 38.11492], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: oineis
     side: greeks
@@ -133,24 +133,24 @@ units:
     strength: 900
     commander: miltiades
     track:
-      - { t: "-490-09-12T04:30", at: [23.9688, 38.11369], facing: 30, frontage_m: 101, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
-      - { t: "-490-09-12T05:30", at: [23.9688, 38.11369], frontage_m: 101, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.96853, 38.11381], facing: 30, frontage_m: 101, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
+      - { t: "-490-09-12T05:30", at: [23.96853, 38.11381], facing: 30, frontage_m: 101, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.96896, 38.1157], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "In the thinned centre, a few ranks deep (Herodotus 6.111); four ranks is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.96896, 38.1157], facing: 30, frontage_m: 202, depth_m: 6, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.97689, 38.12654], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "At grips with the Persian line." }
       - { t: "-490-09-12T07:05", at: [23.97655, 38.12607], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "Pressed back by the Persians and Sakai." }
       - { t: "-490-09-12T07:15", at: [23.97609, 38.12545], frontage_m: 202, depth_m: 6, state: routed, note: "Broken; the Persians pursue inland (Herodotus 6.113)." }
-      - { t: "-490-09-12T07:50", at: [23.9689, 38.11417], frontage_m: 202, depth_m: 6, state: routed }
-      - { t: "-490-09-12T08:05", at: [23.9689, 38.11417], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
-      - { t: "-490-09-12T08:10", at: [23.9689, 38.11417], frontage_m: 202, depth_m: 6, state: moving }
-      - { t: "-490-09-12T08:25", at: [23.97347, 38.11978], facing: 30, frontage_m: 141, depth_m: 6, state: engaged, note: "Back in the fight against the Persian centre." }
+      - { t: "-490-09-12T07:50", at: [23.9689, 38.11417], frontage_m: 152, depth_m: 10, state: routed }
+      - { t: "-490-09-12T08:05", at: [23.9689, 38.11417], facing: 30, frontage_m: 152, depth_m: 10, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
+      - { t: "-490-09-12T08:10", at: [23.9689, 38.11417], frontage_m: 152, depth_m: 10, state: moving }
+      - { t: "-490-09-12T08:25", at: [23.97347, 38.11978], facing: 30, frontage_m: 141, depth_m: 10, state: engaged, note: "Back in the fight against the Persian centre." }
       - { t: "-490-09-12T08:35", at: [23.97347, 38.11978], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.9849, 38.13391], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.02057, 38.13831], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.9849, 38.13391], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.02057, 38.13831], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.02305, 38.13852], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.02305, 38.13852], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.02305, 38.13852], frontage_m: 60, depth_m: 30, state: moving, note: "Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed." }
-      - { t: "-490-09-12T11:30", at: [23.98176, 38.12962], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.98117, 38.12989], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.9702, 38.11451], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: akamantis
     side: greeks
@@ -160,24 +160,24 @@ units:
     echelon: regiment
     strength: 900
     track:
-      - { t: "-490-09-12T04:30", at: [23.9697, 38.11328], facing: 30, frontage_m: 101, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
-      - { t: "-490-09-12T05:30", at: [23.9697, 38.11328], frontage_m: 101, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.96957, 38.11334], facing: 30, frontage_m: 101, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
+      - { t: "-490-09-12T05:30", at: [23.96957, 38.11334], facing: 30, frontage_m: 101, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.97096, 38.11479], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "In the thinned centre, a few ranks deep (Herodotus 6.111); four ranks is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.97096, 38.11479], facing: 30, frontage_m: 202, depth_m: 6, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.97888, 38.12563], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "At grips with the Persian line." }
       - { t: "-490-09-12T07:05", at: [23.97854, 38.12516], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "Pressed back by the Persians and Sakai." }
       - { t: "-490-09-12T07:15", at: [23.97809, 38.12454], frontage_m: 202, depth_m: 6, state: routed, note: "Broken; the Persians pursue inland (Herodotus 6.113)." }
-      - { t: "-490-09-12T07:50", at: [23.97049, 38.11344], frontage_m: 202, depth_m: 6, state: routed }
-      - { t: "-490-09-12T08:05", at: [23.97049, 38.11344], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
-      - { t: "-490-09-12T08:10", at: [23.97049, 38.11344], frontage_m: 202, depth_m: 6, state: moving }
-      - { t: "-490-09-12T08:25", at: [23.97487, 38.11914], facing: 30, frontage_m: 141, depth_m: 6, state: engaged, note: "Back in the fight against the Persian centre." }
+      - { t: "-490-09-12T07:50", at: [23.97049, 38.11344], frontage_m: 152, depth_m: 10, state: routed }
+      - { t: "-490-09-12T08:05", at: [23.97049, 38.11344], facing: 30, frontage_m: 152, depth_m: 10, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
+      - { t: "-490-09-12T08:10", at: [23.97049, 38.11344], frontage_m: 152, depth_m: 10, state: moving }
+      - { t: "-490-09-12T08:25", at: [23.97487, 38.11914], facing: 30, frontage_m: 141, depth_m: 10, state: engaged, note: "Back in the fight against the Persian centre." }
       - { t: "-490-09-12T08:35", at: [23.97487, 38.11914], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.9859, 38.13346], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.02113, 38.13855], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.9859, 38.13346], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.02113, 38.13855], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.02423, 38.13898], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.02423, 38.13898], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.02423, 38.13898], frontage_m: 60, depth_m: 30, state: moving, note: "Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed." }
-      - { t: "-490-09-12T11:30", at: [23.98276, 38.12917], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.98247, 38.1293], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.97139, 38.11396], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: leontis
     side: greeks
@@ -188,23 +188,23 @@ units:
     strength: 900
     track:
       - { t: "-490-09-12T04:30", at: [23.9706, 38.11287], facing: 30, frontage_m: 101, depth_m: 30, state: formed, note: "In camp by the Herakleion. Plutarch, Aristides 5.3: Leontis and Antiochis side by side in the centre." }
-      - { t: "-490-09-12T05:30", at: [23.9706, 38.11287], frontage_m: 101, depth_m: 30, state: moving }
+      - { t: "-490-09-12T05:30", at: [23.9706, 38.11287], facing: 30, frontage_m: 101, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.97295, 38.11388], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "In the thinned centre, a few ranks deep (Herodotus 6.111); four ranks is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.97295, 38.11388], facing: 30, frontage_m: 202, depth_m: 6, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.98088, 38.12472], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "At grips with the Persian line." }
       - { t: "-490-09-12T07:05", at: [23.98054, 38.12425], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "Pressed back by the Persians and Sakai." }
       - { t: "-490-09-12T07:15", at: [23.98008, 38.12363], frontage_m: 202, depth_m: 6, state: routed, note: "Broken; the Persians pursue inland (Herodotus 6.113)." }
-      - { t: "-490-09-12T07:50", at: [23.97209, 38.11271], frontage_m: 202, depth_m: 6, state: routed }
-      - { t: "-490-09-12T08:05", at: [23.97209, 38.11271], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
-      - { t: "-490-09-12T08:10", at: [23.97209, 38.11271], frontage_m: 202, depth_m: 6, state: moving }
-      - { t: "-490-09-12T08:25", at: [23.97626, 38.1185], facing: 30, frontage_m: 141, depth_m: 6, state: engaged, note: "Back in the fight against the Persian centre." }
+      - { t: "-490-09-12T07:50", at: [23.97209, 38.11271], frontage_m: 152, depth_m: 10, state: routed }
+      - { t: "-490-09-12T08:05", at: [23.97209, 38.11271], facing: 30, frontage_m: 152, depth_m: 10, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
+      - { t: "-490-09-12T08:10", at: [23.97209, 38.11271], frontage_m: 152, depth_m: 10, state: moving }
+      - { t: "-490-09-12T08:25", at: [23.97626, 38.1185], facing: 30, frontage_m: 141, depth_m: 10, state: engaged, note: "Back in the fight against the Persian centre." }
       - { t: "-490-09-12T08:35", at: [23.97626, 38.1185], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.9869, 38.133], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.02175, 38.13881], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.9869, 38.133], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.02175, 38.13881], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.02542, 38.13943], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.02542, 38.13943], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.02542, 38.13943], frontage_m: 60, depth_m: 30, state: moving, note: "Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed." }
-      - { t: "-490-09-12T11:30", at: [23.98376, 38.12871], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.98377, 38.12871], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.97259, 38.11342], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: antiochis
     side: greeks
@@ -215,20 +215,20 @@ units:
     strength: 900
     commander: aristides
     track:
-      - { t: "-490-09-12T04:30", at: [23.9715, 38.11246], facing: 30, frontage_m: 101, depth_m: 30, state: formed, note: "In camp by the Herakleion. Plutarch, Aristides 5.3: Leontis and Antiochis side by side in the centre." }
-      - { t: "-490-09-12T05:30", at: [23.9715, 38.11246], frontage_m: 101, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.97164, 38.11239], facing: 30, frontage_m: 101, depth_m: 30, state: formed, note: "In camp by the Herakleion. Plutarch, Aristides 5.3: Leontis and Antiochis side by side in the centre." }
+      - { t: "-490-09-12T05:30", at: [23.97164, 38.11239], facing: 30, frontage_m: 101, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.97495, 38.11297], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "In the thinned centre, a few ranks deep (Herodotus 6.111); four ranks is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.97495, 38.11297], facing: 30, frontage_m: 202, depth_m: 6, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.98287, 38.12381], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "At grips with the Persian line." }
       - { t: "-490-09-12T07:05", at: [23.98253, 38.12334], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "Pressed back by the Persians and Sakai." }
       - { t: "-490-09-12T07:15", at: [23.98208, 38.12272], frontage_m: 202, depth_m: 6, state: routed, note: "Broken; the Persians pursue inland (Herodotus 6.113)." }
-      - { t: "-490-09-12T07:50", at: [23.97368, 38.11198], frontage_m: 202, depth_m: 6, state: routed }
-      - { t: "-490-09-12T08:05", at: [23.97368, 38.11198], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
-      - { t: "-490-09-12T08:10", at: [23.97368, 38.11198], frontage_m: 202, depth_m: 6, state: moving }
-      - { t: "-490-09-12T08:25", at: [23.97766, 38.11787], facing: 30, frontage_m: 141, depth_m: 6, state: engaged, note: "Back in the fight against the Persian centre." }
+      - { t: "-490-09-12T07:50", at: [23.97368, 38.11198], frontage_m: 152, depth_m: 10, state: routed }
+      - { t: "-490-09-12T08:05", at: [23.97368, 38.11198], facing: 30, frontage_m: 152, depth_m: 10, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
+      - { t: "-490-09-12T08:10", at: [23.97368, 38.11198], frontage_m: 152, depth_m: 10, state: moving }
+      - { t: "-490-09-12T08:25", at: [23.97766, 38.11787], facing: 30, frontage_m: 141, depth_m: 10, state: engaged, note: "Back in the fight against the Persian centre." }
       - { t: "-490-09-12T08:35", at: [23.97766, 38.11787], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.98789, 38.13255], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.02234, 38.13905], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.98789, 38.13255], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.02234, 38.13905], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.02663, 38.13987], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.02663, 38.13987], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T10:50", at: [24.02663, 38.13987], frontage_m: 60, depth_m: 30, state: moving, note: "Left on the field with Aristides to guard the prisoners and the booty (Plutarch, Aristides 5.4-5)." }
@@ -241,24 +241,24 @@ units:
     echelon: regiment
     strength: 900
     track:
-      - { t: "-490-09-12T04:30", at: [23.97239, 38.11205], facing: 30, frontage_m: 101, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
-      - { t: "-490-09-12T05:30", at: [23.97239, 38.11205], frontage_m: 101, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.97268, 38.11192], facing: 30, frontage_m: 101, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
+      - { t: "-490-09-12T05:30", at: [23.97268, 38.11192], facing: 30, frontage_m: 101, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.97694, 38.11206], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "In the thinned centre, a few ranks deep (Herodotus 6.111); four ranks is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.97694, 38.11206], facing: 30, frontage_m: 202, depth_m: 6, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.98487, 38.1229], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "At grips with the Persian line." }
       - { t: "-490-09-12T07:05", at: [23.98453, 38.12243], facing: 30, frontage_m: 202, depth_m: 6, state: engaged, note: "Pressed back by the Persians and Sakai." }
       - { t: "-490-09-12T07:15", at: [23.98407, 38.12181], frontage_m: 202, depth_m: 6, state: routed, note: "Broken; the Persians pursue inland (Herodotus 6.113)." }
-      - { t: "-490-09-12T07:50", at: [23.97528, 38.11125], frontage_m: 202, depth_m: 6, state: routed }
-      - { t: "-490-09-12T08:05", at: [23.97528, 38.11125], facing: 30, frontage_m: 202, depth_m: 6, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
-      - { t: "-490-09-12T08:10", at: [23.97528, 38.11125], frontage_m: 202, depth_m: 6, state: moving }
-      - { t: "-490-09-12T08:25", at: [23.97906, 38.11723], facing: 30, frontage_m: 141, depth_m: 6, state: engaged, note: "Back in the fight against the Persian centre." }
+      - { t: "-490-09-12T07:50", at: [23.97528, 38.11125], frontage_m: 152, depth_m: 10, state: routed }
+      - { t: "-490-09-12T08:05", at: [23.97528, 38.11125], facing: 30, frontage_m: 152, depth_m: 10, state: formed, note: "Herodotus does not say what became of the broken centre; drawn rallying and coming back." }
+      - { t: "-490-09-12T08:10", at: [23.97528, 38.11125], frontage_m: 152, depth_m: 10, state: moving }
+      - { t: "-490-09-12T08:25", at: [23.97906, 38.11723], facing: 30, frontage_m: 141, depth_m: 10, state: engaged, note: "Back in the fight against the Persian centre." }
       - { t: "-490-09-12T08:35", at: [23.97906, 38.11723], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.98889, 38.13209], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.02298, 38.1393], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.98889, 38.13209], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.02298, 38.1393], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.02782, 38.1403], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.02782, 38.1403], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.02782, 38.1403], frontage_m: 60, depth_m: 30, state: moving, note: "Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed." }
-      - { t: "-490-09-12T11:30", at: [23.98575, 38.1278], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.98636, 38.12752], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.97498, 38.11233], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: aigeis
     side: greeks
@@ -268,8 +268,8 @@ units:
     echelon: regiment
     strength: 900
     track:
-      - { t: "-490-09-12T04:30", at: [23.97307, 38.11174], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
-      - { t: "-490-09-12T05:30", at: [23.97307, 38.11174], frontage_m: 51, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.97346, 38.11157], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
+      - { t: "-490-09-12T05:30", at: [23.97346, 38.11157], facing: 30, frontage_m: 51, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.97844, 38.11137], facing: 30, frontage_m: 101, depth_m: 12, state: formed, note: "On a wing, strong in numbers (Herodotus 6.111); eight ranks or more is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.97844, 38.11137], facing: 30, frontage_m: 101, depth_m: 12, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.98636, 38.12222], facing: 30, frontage_m: 101, depth_m: 12, state: engaged, note: "At grips with the Persian line." }
@@ -277,12 +277,12 @@ units:
       - { t: "-490-09-12T07:30", at: [23.98636, 38.12222], facing: 300, frontage_m: 101, depth_m: 12, state: moving, note: "Wheeling in on the Persian centre (Herodotus 6.113)." }
       - { t: "-490-09-12T07:55", at: [23.98055, 38.11681], facing: 300, frontage_m: 101, depth_m: 12, state: engaged, note: "On the flank of the Persians and Sakai who broke the centre." }
       - { t: "-490-09-12T08:35", at: [23.98055, 38.11681], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.98964, 38.13175], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.02354, 38.13951], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.98964, 38.13175], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.02354, 38.13951], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.02903, 38.14071], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.02903, 38.14071], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.02903, 38.14071], frontage_m: 60, depth_m: 30, state: moving, note: "Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed." }
-      - { t: "-490-09-12T11:30", at: [23.9865, 38.12746], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.98733, 38.12708], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.97588, 38.11192], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: erechtheis
     side: greeks
@@ -292,8 +292,8 @@ units:
     echelon: regiment
     strength: 900
     track:
-      - { t: "-490-09-12T04:30", at: [23.97352, 38.11154], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
-      - { t: "-490-09-12T05:30", at: [23.97352, 38.11154], frontage_m: 51, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.97397, 38.11133], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Its place in the line is a guess: the sources place only Aiantis, Leontis, Antiochis and the Plataeans." }
+      - { t: "-490-09-12T05:30", at: [23.97397, 38.11133], facing: 30, frontage_m: 51, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.97944, 38.11092], facing: 30, frontage_m: 101, depth_m: 12, state: formed, note: "On a wing, strong in numbers (Herodotus 6.111); eight ranks or more is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.97944, 38.11092], facing: 30, frontage_m: 101, depth_m: 12, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.98736, 38.12176], facing: 30, frontage_m: 101, depth_m: 12, state: engaged, note: "At grips with the Persian line." }
@@ -301,12 +301,12 @@ units:
       - { t: "-490-09-12T07:30", at: [23.98736, 38.12176], facing: 300, frontage_m: 101, depth_m: 12, state: moving, note: "Wheeling in on the Persian centre (Herodotus 6.113)." }
       - { t: "-490-09-12T07:55", at: [23.98121, 38.1177], facing: 300, frontage_m: 101, depth_m: 12, state: engaged, note: "On the flank of the Persians and Sakai who broke the centre." }
       - { t: "-490-09-12T08:35", at: [23.98121, 38.1177], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.99014, 38.13152], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.02412, 38.13974], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.99014, 38.13152], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.02412, 38.13974], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.03026, 38.14112], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.03026, 38.14112], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.03026, 38.14112], frontage_m: 60, depth_m: 30, state: moving, note: "Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed." }
-      - { t: "-490-09-12T11:30", at: [23.987, 38.12723], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.98798, 38.12679], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.97648, 38.11164], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: aiantis
     side: greeks
@@ -317,8 +317,8 @@ units:
     strength: 900
     commander: callimachus
     track:
-      - { t: "-490-09-12T04:30", at: [23.97397, 38.11133], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Herodotus 6.111: the polemarch held the right; Plutarch (Table Talk 1.10.3, from Aeschylus) puts Aiantis there." }
-      - { t: "-490-09-12T05:30", at: [23.97397, 38.11133], frontage_m: 51, depth_m: 30, state: moving }
+      - { t: "-490-09-12T04:30", at: [23.97449, 38.11109], facing: 30, frontage_m: 51, depth_m: 30, state: formed, note: "In camp by the Herakleion. Herodotus 6.111: the polemarch held the right; Plutarch (Table Talk 1.10.3, from Aeschylus) puts Aiantis there." }
+      - { t: "-490-09-12T05:30", at: [23.97449, 38.11109], facing: 30, frontage_m: 51, depth_m: 30, state: moving }
       - { t: "-490-09-12T05:55", at: [23.98043, 38.11046], facing: 30, frontage_m: 101, depth_m: 12, state: formed, note: "On a wing, strong in numbers (Herodotus 6.111); eight ranks or more is a modern guess." }
       - { t: "-490-09-12T06:15", at: [23.98043, 38.11046], facing: 30, frontage_m: 101, depth_m: 12, state: moving, note: "Advancing at a run (Herodotus 6.112)." }
       - { t: "-490-09-12T06:27", at: [23.98836, 38.12131], facing: 30, frontage_m: 101, depth_m: 12, state: engaged, note: "At grips with the Persian line." }
@@ -326,12 +326,12 @@ units:
       - { t: "-490-09-12T07:30", at: [23.98836, 38.12131], facing: 300, frontage_m: 101, depth_m: 12, state: moving, note: "Wheeling in on the Persian centre (Herodotus 6.113)." }
       - { t: "-490-09-12T07:55", at: [23.98187, 38.1186], facing: 300, frontage_m: 101, depth_m: 12, state: engaged, note: "On the flank of the Persians and Sakai who broke the centre." }
       - { t: "-490-09-12T08:35", at: [23.98187, 38.1186], frontage_m: 100, depth_m: 12, state: moving, note: "In pursuit, cutting the Persians down as they run (Herodotus 6.113)." }
-      - { t: "-490-09-12T09:00", at: [23.99064, 38.1313], frontage_m: 100, depth_m: 12, state: moving }
-      - { t: "-490-09-12T09:25", at: [24.02472, 38.13997], frontage_m: 100, depth_m: 12, state: moving }
+      - { t: "-490-09-12T09:00", at: [23.99064, 38.1313], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
+      - { t: "-490-09-12T09:25", at: [24.02472, 38.13997], facing: 30, frontage_m: 50, depth_m: 24, state: moving }
       - { t: "-490-09-12T09:45", at: [24.03151, 38.14151], facing: 140, frontage_m: 100, depth_m: 12, state: engaged, note: "At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113)." }
       - { t: "-490-09-12T10:30", at: [24.03151, 38.14151], facing: 140, frontage_m: 100, depth_m: 12, state: formed, note: "The fleet has pushed off." }
       - { t: "-490-09-12T11:00", at: [24.03151, 38.14151], frontage_m: 60, depth_m: 30, state: moving, note: "Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed." }
-      - { t: "-490-09-12T11:30", at: [23.9875, 38.12701], frontage_m: 60, depth_m: 30, state: moving }
+      - { t: "-490-09-12T11:30", at: [23.98863, 38.12649], frontage_m: 60, depth_m: 30, state: moving }
       - { t: "-490-09-12T12:20", at: [23.97708, 38.11137], facing: 210, frontage_m: 60, depth_m: 30, state: formed }
   - id: right-wing
     side: persians
@@ -349,8 +349,8 @@ units:
       - { t: "-490-09-12T07:15", at: [23.97558, 38.12838], frontage_m: 250, depth_m: 60, state: routed, note: "Beaten by the Athenian wing in front of it, and let go (Herodotus 6.113)." }
       - { t: "-490-09-12T07:45", at: [23.988, 38.14], frontage_m: 250, depth_m: 60, state: routed }
       - { t: "-490-09-12T08:15", at: [24.006, 38.145], frontage_m: 250, depth_m: 60, state: routed, note: "Running for the ships past the camp and the marsh." }
-      - { t: "-490-09-12T08:35", at: [24.02806, 38.13989], facing: 320, frontage_m: 250, depth_m: 60, state: routed }
-      - { t: "-490-09-12T09:10", at: [24.02818, 38.13968], frontage_m: 250, depth_m: 60, state: gone, note: "Aboard the ships." }
+      - { t: "-490-09-12T08:35", at: [24.02787, 38.14021], facing: 320, frontage_m: 250, depth_m: 60, state: routed }
+      - { t: "-490-09-12T09:10", at: [24.02787, 38.14021], frontage_m: 250, depth_m: 60, state: gone, note: "Aboard the ships." }
   - id: persians
     side: persians
     name: "Persians"
@@ -368,10 +368,10 @@ units:
       - { t: "-490-09-12T07:15", at: [23.97824, 38.12473], frontage_m: 390, depth_m: 20, state: moving, note: "Breaking through and pursuing inland (Herodotus 6.113)." }
       - { t: "-490-09-12T07:50", at: [23.97497, 38.12024], facing: 210, frontage_m: 390, depth_m: 20, state: engaged, note: "Caught by the Athenian wings closing in from both sides." }
       - { t: "-490-09-12T08:30", at: [23.97508, 38.1204], facing: 210, frontage_m: 220, depth_m: 60, state: routed, note: "Broken; running for the ships." }
-      - { t: "-490-09-12T08:55", at: [23.98524, 38.1322], frontage_m: 220, depth_m: 60, state: routed }
+      - { t: "-490-09-12T08:55", at: [23.98466, 38.13246], frontage_m: 220, depth_m: 60, state: routed }
       - { t: "-490-09-12T09:15", at: [24.014, 38.1395], frontage_m: 220, depth_m: 60, state: routed, note: "Along the strip between the marsh and the sea to the ships." }
-      - { t: "-490-09-12T09:35", at: [24.02069, 38.13703], facing: 320, frontage_m: 220, depth_m: 60, state: engaged, note: "Fighting at the ships to get aboard (Herodotus 6.113-115)." }
-      - { t: "-490-09-12T10:20", at: [24.0214, 38.13708], frontage_m: 220, depth_m: 60, state: gone, note: "Aboard, or dead on the shore." }
+      - { t: "-490-09-12T09:35", at: [24.02064, 38.13711], facing: 320, frontage_m: 220, depth_m: 60, state: engaged, note: "Fighting at the ships to get aboard (Herodotus 6.113-115)." }
+      - { t: "-490-09-12T10:20", at: [24.02121, 38.13735], frontage_m: 220, depth_m: 60, state: gone, note: "Aboard, or dead on the shore." }
   - id: sakai
     side: persians
     name: "Sakai"
@@ -388,10 +388,10 @@ units:
       - { t: "-490-09-12T07:15", at: [23.98209, 38.12297], frontage_m: 390, depth_m: 20, state: moving, note: "Breaking through and pursuing inland (Herodotus 6.113)." }
       - { t: "-490-09-12T07:50", at: [23.97882, 38.11848], facing: 210, frontage_m: 390, depth_m: 20, state: engaged, note: "Caught by the Athenian wings closing in from both sides." }
       - { t: "-490-09-12T08:30", at: [23.97893, 38.11864], facing: 210, frontage_m: 220, depth_m: 60, state: routed, note: "Broken; running for the ships." }
-      - { t: "-490-09-12T08:55", at: [23.98678, 38.13149], frontage_m: 220, depth_m: 60, state: routed }
+      - { t: "-490-09-12T08:55", at: [23.98736, 38.13123], frontage_m: 220, depth_m: 60, state: routed }
       - { t: "-490-09-12T09:15", at: [24.0105, 38.1455], frontage_m: 220, depth_m: 60, state: routed, note: "Some run into the marsh, not knowing the paths (Pausanias 1.32.7)." }
-      - { t: "-490-09-12T09:35", at: [24.02272, 38.13788], facing: 320, frontage_m: 220, depth_m: 60, state: engaged, note: "Fighting at the ships to get aboard (Herodotus 6.113-115)." }
-      - { t: "-490-09-12T10:20", at: [24.02343, 38.13792], frontage_m: 220, depth_m: 60, state: gone, note: "Aboard, or dead on the shore." }
+      - { t: "-490-09-12T09:35", at: [24.02296, 38.13808], facing: 320, frontage_m: 220, depth_m: 60, state: engaged, note: "Fighting at the ships to get aboard (Herodotus 6.113-115)." }
+      - { t: "-490-09-12T10:20", at: [24.02325, 38.1382], frontage_m: 220, depth_m: 60, state: gone, note: "Aboard, or dead on the shore." }
   - id: left-wing
     side: persians
     name: "Persian left wing"
@@ -408,8 +408,8 @@ units:
       - { t: "-490-09-12T07:15", at: [23.98743, 38.12298], frontage_m: 250, depth_m: 60, state: routed, note: "Beaten by the Athenian wing in front of it, and let go (Herodotus 6.113)." }
       - { t: "-490-09-12T07:40", at: [23.999, 38.13], frontage_m: 250, depth_m: 60, state: routed }
       - { t: "-490-09-12T08:05", at: [24.015, 38.138], frontage_m: 250, depth_m: 60, state: routed, note: "Along the shore to the ships." }
-      - { t: "-490-09-12T08:20", at: [24.02507, 38.1388], facing: 320, frontage_m: 250, depth_m: 60, state: routed }
-      - { t: "-490-09-12T08:50", at: [24.0252, 38.1386], frontage_m: 250, depth_m: 60, state: gone, note: "Aboard the ships." }
+      - { t: "-490-09-12T08:20", at: [24.02487, 38.13912], facing: 320, frontage_m: 250, depth_m: 60, state: routed }
+      - { t: "-490-09-12T08:50", at: [24.02487, 38.13912], frontage_m: 250, depth_m: 60, state: gone, note: "Aboard the ships." }
   - id: ship-taken-1
     side: persians
     name: "Ship taken"
@@ -417,9 +417,9 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.01986, 38.13608], facing: 160, state: formed, note: "Beached stern first at the west end of Schinias beach." }
-      - { t: "-490-09-12T09:35", at: [24.01986, 38.13608], facing: 160, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
-      - { t: "-490-09-12T10:20", at: [24.01986, 38.13608], facing: 160, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
+      - { t: "-490-09-12T04:30", at: [24.01986, 38.13608], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached stern first at the west end of Schinias beach." }
+      - { t: "-490-09-12T09:35", at: [24.01986, 38.13608], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:20", at: [24.01986, 38.13608], facing: 160, frontage_m: 6, depth_m: 40, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
   - id: ship-taken-2
     side: persians
     name: "Ship taken"
@@ -427,9 +427,9 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.0202, 38.13624], facing: 160, state: formed, note: "Beached stern first at the west end of Schinias beach." }
-      - { t: "-490-09-12T09:35", at: [24.0202, 38.13624], facing: 160, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
-      - { t: "-490-09-12T10:20", at: [24.0202, 38.13624], facing: 160, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
+      - { t: "-490-09-12T04:30", at: [24.0202, 38.13624], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached stern first at the west end of Schinias beach." }
+      - { t: "-490-09-12T09:35", at: [24.0202, 38.13624], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:20", at: [24.0202, 38.13624], facing: 160, frontage_m: 6, depth_m: 40, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
   - id: ship-taken-3
     side: persians
     name: "Ship taken"
@@ -437,9 +437,9 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.02053, 38.13639], facing: 160, state: formed, note: "Beached stern first at the west end of Schinias beach." }
-      - { t: "-490-09-12T09:35", at: [24.02053, 38.13639], facing: 160, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
-      - { t: "-490-09-12T10:20", at: [24.02053, 38.13639], facing: 160, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
+      - { t: "-490-09-12T04:30", at: [24.02053, 38.13639], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached stern first at the west end of Schinias beach." }
+      - { t: "-490-09-12T09:35", at: [24.02053, 38.13639], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:20", at: [24.02053, 38.13639], facing: 160, frontage_m: 6, depth_m: 40, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
   - id: ship-taken-4
     side: persians
     name: "Ship taken"
@@ -447,9 +447,9 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.02088, 38.13655], facing: 160, state: formed, note: "Beached stern first at the west end of Schinias beach." }
-      - { t: "-490-09-12T09:35", at: [24.02088, 38.13655], facing: 160, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
-      - { t: "-490-09-12T10:20", at: [24.02088, 38.13655], facing: 160, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
+      - { t: "-490-09-12T04:30", at: [24.02088, 38.13655], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached stern first at the west end of Schinias beach." }
+      - { t: "-490-09-12T09:35", at: [24.02088, 38.13655], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:20", at: [24.02088, 38.13655], facing: 160, frontage_m: 6, depth_m: 40, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
   - id: ship-taken-5
     side: persians
     name: "Ship taken"
@@ -457,9 +457,9 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.02122, 38.13669], facing: 160, state: formed, note: "Beached stern first at the west end of Schinias beach." }
-      - { t: "-490-09-12T09:35", at: [24.02122, 38.13669], facing: 160, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
-      - { t: "-490-09-12T10:20", at: [24.02122, 38.13669], facing: 160, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
+      - { t: "-490-09-12T04:30", at: [24.02122, 38.13669], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached stern first at the west end of Schinias beach." }
+      - { t: "-490-09-12T09:35", at: [24.02122, 38.13669], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:20", at: [24.02122, 38.13669], facing: 160, frontage_m: 6, depth_m: 40, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
   - id: ship-taken-6
     side: persians
     name: "Ship taken"
@@ -467,9 +467,9 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.02156, 38.13684], facing: 160, state: formed, note: "Beached stern first at the west end of Schinias beach." }
-      - { t: "-490-09-12T09:35", at: [24.02156, 38.13684], facing: 160, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
-      - { t: "-490-09-12T10:20", at: [24.02156, 38.13684], facing: 160, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
+      - { t: "-490-09-12T04:30", at: [24.02156, 38.13684], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached stern first at the west end of Schinias beach." }
+      - { t: "-490-09-12T09:35", at: [24.02156, 38.13684], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:20", at: [24.02156, 38.13684], facing: 160, frontage_m: 6, depth_m: 40, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
   - id: ship-taken-7
     side: persians
     name: "Ship taken"
@@ -477,9 +477,9 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.02191, 38.13699], facing: 160, state: formed, note: "Beached stern first at the west end of Schinias beach." }
-      - { t: "-490-09-12T09:35", at: [24.02191, 38.13699], facing: 160, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
-      - { t: "-490-09-12T10:20", at: [24.02191, 38.13699], facing: 160, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
+      - { t: "-490-09-12T04:30", at: [24.02191, 38.13699], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached stern first at the west end of Schinias beach." }
+      - { t: "-490-09-12T09:35", at: [24.02191, 38.13699], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians lay hold of the ships and call for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:20", at: [24.02191, 38.13699], facing: 160, frontage_m: 6, depth_m: 40, state: destroyed, note: "One of the seven ships the Athenians took (Herodotus 6.115)." }
   - id: ships-1
     side: persians
     name: "Persian ships"
@@ -487,12 +487,13 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.02271, 38.13733], facing: 160, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:15", at: [24.02271, 38.13733], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:45", at: [24.02447, 38.13352], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04384, 38.13311], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.07, 38.112], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0871, 38.1093], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.02271, 38.13733], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T09:35", at: [24.02271, 38.13733], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians reach the ships, calling for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:15", at: [24.02271, 38.13733], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:45", at: [24.02447, 38.13352], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04384, 38.13311], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.07, 38.112], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0871, 38.1093], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-2
     side: persians
     name: "Persian ships"
@@ -500,12 +501,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.02557, 38.13608], facing: 160, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:05", at: [24.02557, 38.13608], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:35", at: [24.02732, 38.13227], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04466, 38.13316], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.072, 38.1105], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0891, 38.1078], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.02557, 38.13608], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:05", at: [24.02557, 38.13608], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:35", at: [24.02732, 38.13227], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04466, 38.13316], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.072, 38.112], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0891, 38.1093], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-3
     side: persians
     name: "Persian ships"
@@ -513,12 +514,13 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.02607, 38.13863], facing: 160, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:15", at: [24.02607, 38.13863], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:45", at: [24.02783, 38.13482], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04494, 38.13319], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.074, 38.109], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0911, 38.1063], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.02607, 38.13863], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T09:35", at: [24.02607, 38.13863], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians reach the ships, calling for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:15", at: [24.02607, 38.13863], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:45", at: [24.02783, 38.13482], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04494, 38.13319], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.074, 38.112], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0911, 38.1093], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-4
     side: persians
     name: "Persian ships"
@@ -526,12 +528,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.0289, 38.13732], facing: 160, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:05", at: [24.0289, 38.13732], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:35", at: [24.03065, 38.13351], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04531, 38.13321], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.076, 38.112], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0931, 38.1093], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.0289, 38.13732], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:05", at: [24.0289, 38.13732], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:35", at: [24.03065, 38.13351], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04531, 38.13321], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.076, 38.112], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0931, 38.1093], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-5
     side: persians
     name: "Persian ships"
@@ -539,12 +541,13 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.0295, 38.13984], facing: 160, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:15", at: [24.0295, 38.13984], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:45", at: [24.03125, 38.13603], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04474, 38.13318], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.07, 38.1105], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0871, 38.1078], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.0295, 38.13984], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T09:35", at: [24.0295, 38.13984], facing: 160, frontage_m: 6, depth_m: 40, state: engaged, note: "The Athenians reach the ships, calling for fire (Herodotus 6.113)." }
+      - { t: "-490-09-12T10:15", at: [24.0295, 38.13984], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:45", at: [24.03125, 38.13603], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04474, 38.13318], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.07, 38.1105], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0871, 38.1078], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-6
     side: persians
     name: "Persian ships"
@@ -552,12 +555,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.03222, 38.13844], facing: 160, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:05", at: [24.03222, 38.13844], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:35", at: [24.03397, 38.13463], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04568, 38.1332], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.072, 38.109], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0891, 38.1063], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.03222, 38.13844], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:05", at: [24.03222, 38.13844], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:35", at: [24.03397, 38.13463], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04568, 38.1332], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.072, 38.1105], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0891, 38.1078], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-7
     side: persians
     name: "Persian ships"
@@ -565,12 +568,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.03297, 38.14093], facing: 160, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:15", at: [24.03297, 38.14093], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:45", at: [24.03473, 38.13712], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04709, 38.13334], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.074, 38.112], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0911, 38.1093], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.03297, 38.14093], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:15", at: [24.03297, 38.14093], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:45", at: [24.03473, 38.13712], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04709, 38.13334], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.074, 38.1105], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0911, 38.1078], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-8
     side: persians
     name: "Persian ships"
@@ -578,12 +581,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.03555, 38.13939], facing: 160, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:05", at: [24.03555, 38.13939], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:35", at: [24.03731, 38.13558], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04626, 38.13326], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.076, 38.1105], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0931, 38.1078], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.03555, 38.13939], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:05", at: [24.03555, 38.13939], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:35", at: [24.03731, 38.13558], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04626, 38.13326], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.076, 38.1105], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0931, 38.1078], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-9
     side: persians
     name: "Persian ships"
@@ -591,12 +594,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.03653, 38.14182], facing: 160, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:15", at: [24.03653, 38.14182], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:45", at: [24.03828, 38.13801], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04572, 38.13325], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.07, 38.109], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0871, 38.1063], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.03653, 38.14182], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:15", at: [24.03653, 38.14182], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:45", at: [24.03828, 38.13801], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04572, 38.13325], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.07, 38.109], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0871, 38.1063], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-10
     side: persians
     name: "Persian ships"
@@ -604,12 +607,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.03895, 38.14012], facing: 160, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:05", at: [24.03895, 38.14012], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:35", at: [24.04071, 38.13631], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04623, 38.13325], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.072, 38.112], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0891, 38.1093], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.03895, 38.14012], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:05", at: [24.03895, 38.14012], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:35", at: [24.04071, 38.13631], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04623, 38.13325], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.072, 38.109], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0891, 38.1063], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-11
     side: persians
     name: "Persian ships"
@@ -617,12 +620,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.04016, 38.14247], facing: 160, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:15", at: [24.04016, 38.14247], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:45", at: [24.04192, 38.13866], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04673, 38.13325], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.074, 38.1105], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0911, 38.1078], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.04016, 38.14247], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:15", at: [24.04016, 38.14247], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:45", at: [24.04192, 38.13866], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04673, 38.13325], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.074, 38.109], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0911, 38.1063], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-12
     side: persians
     name: "Persian ships"
@@ -630,12 +633,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.04234, 38.14059], facing: 160, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:05", at: [24.04234, 38.14059], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:35", at: [24.04409, 38.13678], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04683, 38.13325], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.076, 38.109], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0931, 38.1063], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.04234, 38.14059], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:05", at: [24.04234, 38.14059], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:35", at: [24.04409, 38.13678], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04683, 38.13325], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.076, 38.109], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0931, 38.1063], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-13
     side: persians
     name: "Persian ships"
@@ -643,12 +646,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.04386, 38.14283], facing: 160, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:15", at: [24.04386, 38.14283], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:45", at: [24.04562, 38.13902], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04627, 38.13328], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.07, 38.112], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0871, 38.1093], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.04386, 38.14283], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:15", at: [24.04386, 38.14283], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:45", at: [24.04562, 38.13902], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04627, 38.13328], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.07, 38.1075], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0871, 38.1048], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-14
     side: persians
     name: "Persian ships"
@@ -656,12 +659,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.04586, 38.14082], facing: 160, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:05", at: [24.04586, 38.14082], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:35", at: [24.04761, 38.13701], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04664, 38.13325], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.072, 38.1105], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0891, 38.1078], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.04586, 38.14082], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:05", at: [24.04586, 38.14082], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:35", at: [24.04761, 38.13701], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04664, 38.13325], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.072, 38.1075], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0891, 38.1048], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-15
     side: persians
     name: "Persian ships"
@@ -669,12 +672,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.04755, 38.14292], facing: 160, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:15", at: [24.04755, 38.14292], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:45", at: [24.04931, 38.13911], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04745, 38.13321], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.074, 38.109], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0911, 38.1063], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.04755, 38.14292], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "Beached on Schinias beach. Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:15", at: [24.04755, 38.14292], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:45", at: [24.04931, 38.13911], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04745, 38.13321], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.074, 38.1075], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0911, 38.1048], frontage_m: 6, depth_m: 40, state: gone }
   - id: ships-16
     side: persians
     name: "Persian ships"
@@ -682,12 +685,12 @@ units:
     type: galley
     echelon: 
     track:
-      - { t: "-490-09-12T04:30", at: [24.04908, 38.1407], facing: 160, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
-      - { t: "-490-09-12T10:05", at: [24.04908, 38.1407], facing: 160, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
-      - { t: "-490-09-12T10:35", at: [24.05084, 38.13689], state: moving }
-      - { t: "-490-09-12T11:15", at: [24.04776, 38.13319], state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
-      - { t: "-490-09-12T11:45", at: [24.076, 38.112], state: moving }
-      - { t: "-490-09-12T12:00", at: [24.0931, 38.1093], state: gone }
+      - { t: "-490-09-12T04:30", at: [24.04908, 38.1407], facing: 160, frontage_m: 6, depth_m: 40, state: formed, note: "At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet." }
+      - { t: "-490-09-12T10:05", at: [24.04908, 38.1407], facing: 160, frontage_m: 6, depth_m: 40, state: moving, note: "Pushing off with the men who reached them (Herodotus 6.115)." }
+      - { t: "-490-09-12T10:35", at: [24.05084, 38.13689], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T11:15", at: [24.04776, 38.13319], frontage_m: 6, depth_m: 40, state: moving, note: "Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116)." }
+      - { t: "-490-09-12T11:45", at: [24.076, 38.1075], frontage_m: 6, depth_m: 40, state: moving }
+      - { t: "-490-09-12T12:00", at: [24.0931, 38.1048], frontage_m: 6, depth_m: 40, state: gone }
 people:
   - id: miltiades
     name: "Miltiades"

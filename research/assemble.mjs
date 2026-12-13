@@ -1,7 +1,7 @@
 // Writes battle.yaml: battle.in.yaml with its @@name@@ outlines filled in
 // from geometry.mjs, @@UNITS@@ from units.mjs, and the two points of the
 // moment at the ships from the units' tracks. Needs downloads/ (fetch.sh).
-//   node research/assemble.mjs && node research/check.mjs
+//   node research/assemble.mjs && npm run tracks
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
 const here = (f) => new URL(f, import.meta.url);

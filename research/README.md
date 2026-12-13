@@ -77,4 +77,9 @@ OpenStreetMap ids, and proposes the view.
 | `low-ground.mjs` | Today's low ground behind the beaches (`great 1`, `little 3`), the first guess at the marshes; joined in `notes/low-ground.geojson`. |
 | `geometry.mjs` | The outlines `battle.yaml` draws, traced from the above: the sea (today's coastline, clipped to the relief), the beach, the hills above 40 m, the marshes (1 m, its wet margin to 2 m, the Little Marsh to 3 m), the Charadros in its older Sechri bed, the Vrana stream, the marsh's outlet, the Makaria spring and the modern works left out of the relief. `node research/geometry.mjs` prints them as YAML. |
 | `battle.in.yaml`, `units.mjs`, `assemble.mjs` | `battle.yaml` is made, not written by hand: `battle.in.yaml` holds everything but the outlines (`@@name@@`, from `geometry.mjs`) and the units (`@@UNITS@@`, from `units.mjs`, which works out their tracks in metres along the battle lines). Edit those two, then `node research/assemble.mjs` writes `battle.yaml`. |
-| `check.mjs` | What the build does not check in `battle.yaml`: opposing units close but neither engaged, legs faster than a man runs, and events far from their person. |
+
+`npm run tracks` checks what the build does not in `battle.yaml`: opposing
+units close but neither engaged, friendly blocks over each other, legs faster
+than a man runs, events far from their person, and units formed at a point yet
+far off at the next. Findings the battle means go in `check-allow.txt`, each
+with a reason.

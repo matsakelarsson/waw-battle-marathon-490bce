@@ -90,8 +90,8 @@ for (const g of greeks) {
   const X = go(A0, s, 0), C = go(A0, s, GAP - 60);
   const note0 = attested[id] || guess;
   const pts = [
-    { t: '04:30', at: go(A0, s * 0.45 - 120, -200), facing: 30, f: Math.round(f / 2), d: 30, state: 'formed', note: `In camp by the Herakleion. ${note0}` },
-    { t: '05:30', at: go(A0, s * 0.45 - 120, -200), state: 'moving' },
+    { t: '04:30', at: go(A0, s * 0.52 - 120, -200), facing: 30, f: Math.round(f / 2), d: 30, state: 'formed', note: `In camp by the Herakleion. ${note0}` },
+    { t: '05:30', at: go(A0, s * 0.52 - 120, -200), facing: 30, state: 'moving' },
     { t: '05:55', at: X, facing: 30, f, d: deep, state: 'formed', note: part === 'centre' ? 'In the thinned centre, a few ranks deep (Herodotus 6.111); four ranks is a modern guess.' : 'On a wing, strong in numbers (Herodotus 6.111); eight ranks or more is a modern guess.' },
     { t: '06:15', at: X, facing: 30, state: 'moving', note: 'Advancing at a run (Herodotus 6.112).' },
     { t: '06:27', at: C, facing: 30, state: 'engaged', note: 'At grips with the Persian line.' },
@@ -101,7 +101,7 @@ for (const g of greeks) {
     pts.push(
       { t: '07:05', at: go(A0, s, GAP - 120), facing: 30, state: 'engaged', note: 'Pressed back by the Persians and Sakai.' },
       { t: '07:15', at: go(A0, s, GAP - 200), state: 'routed', note: 'Broken; the Persians pursue inland (Herodotus 6.113).' },
-      { t: '07:50', at: go(A0, s * 0.8, -150), state: 'routed' },
+      { t: '07:50', at: go(A0, s * 0.8, -150), f: Math.round(f * 0.75), d: 10, state: 'routed' },
       { t: '08:05', at: go(A0, s * 0.8, -150), facing: 30, state: 'formed', note: 'Herodotus does not say what became of the broken centre; drawn rallying and coming back.' },
       { t: '08:10', at: go(A0, s * 0.8, -150), state: 'moving' },
       { t: '08:25', at: go(persCentre, k, -110), facing: 30, f: Math.round(f * 0.7), state: 'engaged', note: 'Back in the fight against the Persian centre.' },
@@ -121,9 +121,9 @@ for (const g of greeks) {
   const front = along(0.02 + lane * 0.4, 80);
   pts.push(
     { t: '08:35', at: pts.at(-1).at, f: 100, d: 12, state: 'moving', note: 'In pursuit, cutting the Persians down as they run (Herodotus 6.113).' },
-    { t: '09:00', at: go(A0, s * 0.5, GAP + 1000), state: 'moving' },
-    { t: '09:25', at: along((0.02 + lane * 0.4) * 0.5, 160), state: 'moving' },
-    { t: '09:45', at: front, facing: 140, state: 'engaged', note: 'At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113).' },
+    { t: '09:00', at: go(A0, s * 0.5, GAP + 1000), facing: 30, f: 50, d: 24, state: 'moving' },
+    { t: '09:25', at: along((0.02 + lane * 0.4) * 0.5, 160), facing: 30, state: 'moving' },
+    { t: '09:45', at: front, facing: 140, f: 100, d: 12, state: 'engaged', note: 'At the ships: the Athenians call for fire and lay hold of them (Herodotus 6.113).' },
     { t: '10:30', at: front, facing: 140, state: 'formed', note: 'The fleet has pushed off.' },
   );
   if (id === 'antiochis') {
@@ -135,7 +135,7 @@ for (const g of greeks) {
     const home = go(A0, s * 0.6, -60);
     pts.push(
       { t: '11:00', at: front, f: 60, d: 30, state: 'moving', note: id === 'plataeans' ? 'Back to the camp.' : 'Back to their camp, and on to the city to meet the fleet (Herodotus 6.116); whether the same day is disputed.' },
-      { t: '11:30', at: add(go(A0, s * 0.5, GAP + 450), 0, 0), state: 'moving' },
+      { t: '11:30', at: go(A0, s * 0.65, GAP + 450), state: 'moving' },
       { t: '12:20', at: home, facing: 210, state: 'formed' },
     );
   }
@@ -171,12 +171,12 @@ for (const [id, name, short, f, part] of persians) {
       { t: '07:15', at: go(P0, s, -175), state: 'moving', note: 'Breaking through and pursuing inland (Herodotus 6.113).' },
       { t: '07:50', at: go(persCentre, k, 0), facing: 210, state: 'engaged', note: 'Caught by the Athenian wings closing in from both sides.' },
       { t: '08:30', at: go(persCentre, k, 20), facing: 210, f: 220, d: 60, state: 'routed', note: 'Broken; running for the ships.' },
-      { t: '08:55', at: go(P0, k * 0.4, 850), state: 'routed' },
+      { t: '08:55', at: go(P0, k * 0.7, 850), state: 'routed' },
       id === 'sakai'
         ? { t: '09:15', at: [24.0105, 38.1455], state: 'routed', marsh: true, note: 'Some run into the marsh, not knowing the paths (Pausanias 1.32.7).' }
         : { t: '09:15', at: [24.0140, 38.1395], state: 'routed', note: 'Along the strip between the marsh and the sea to the ships.' },
-      { t: '09:35', at: along(id === 'sakai' ? 0.12 : 0.05, 30), facing: 320, state: 'engaged', note: 'Fighting at the ships to get aboard (Herodotus 6.113-115).' },
-      { t: '10:20', at: along(id === 'sakai' ? 0.14 : 0.07, 5), state: 'gone', note: 'Aboard, or dead on the shore.' },
+      { t: '09:35', at: along(id === 'sakai' ? 0.13 : 0.05, 40), facing: 320, state: 'engaged', note: 'Fighting at the ships to get aboard (Herodotus 6.113-115).' },
+      { t: '10:20', at: along(id === 'sakai' ? 0.14 : 0.07, 40), state: 'gone', note: 'Aboard, or dead on the shore.' },
     );
   } else {
     const right = id === 'right-wing';
@@ -187,14 +187,14 @@ for (const [id, name, short, f, part] of persians) {
         ? [
             { t: '07:45', at: [23.9880, 38.1400], state: 'routed' },
             { t: '08:15', at: [24.0060, 38.1450], state: 'routed', note: 'Running for the ships past the camp and the marsh.' },
-            { t: '08:35', at: along(0.3, 30), facing: 320, state: 'routed' },
-            { t: '09:10', at: along(0.3, 5), state: 'gone', note: 'Aboard the ships.' },
+            { t: '08:35', at: along(0.3, 70), facing: 320, state: 'routed' },
+            { t: '09:10', at: along(0.3, 70), state: 'gone', note: 'Aboard the ships.' },
           ]
         : [
             { t: '07:40', at: [23.9990, 38.1300], state: 'routed' },
             { t: '08:05', at: [24.0150, 38.1380], state: 'routed', note: 'Along the shore to the ships.' },
-            { t: '08:20', at: along(0.2, 30), facing: 320, state: 'routed' },
-            { t: '08:50', at: along(0.2, 5), state: 'gone', note: 'Aboard the ships.' },
+            { t: '08:20', at: along(0.2, 70), facing: 320, state: 'routed' },
+            { t: '08:50', at: along(0.2, 70), state: 'gone', note: 'Aboard the ships.' },
           ]),
     );
   }
@@ -202,12 +202,14 @@ for (const [id, name, short, f, part] of persians) {
 }
 
 // ---- Ships: seven taken at the west end; the rest drawn as groups ----
+// Each mark the size the site draws a galley (lists.js), so the track check measures what is seen.
+const HULL = { f: 6, d: 40 };
 // The coast runs about 70 degrees here; the sea lies to its right.
 const off = (p, m) => add(p, m * Math.sin(rad(160)), m * Math.cos(rad(160)));
 for (let i = 0; i < 7; i++) {
   const at = along(0.01 + i * 0.012, -25);
   unit({ id: `ship-taken-${i + 1}`, side: 'persians', name: 'Ship taken', short: 'Taken', type: 'galley', echelon: '' }, [
-    { t: '04:30', at, facing: 160, state: 'formed', note: 'Beached stern first at the west end of Schinias beach.' },
+    { t: '04:30', at, facing: 160, ...HULL, state: 'formed', note: 'Beached stern first at the west end of Schinias beach.' },
     { t: '09:35', at, facing: 160, state: 'engaged', note: 'The Athenians lay hold of the ships and call for fire (Herodotus 6.113).' },
     { t: '10:20', at, facing: 160, state: 'destroyed', note: 'One of the seven ships the Athenians took (Herodotus 6.115).' },
   ]);
@@ -218,9 +220,11 @@ for (let i = 0; i < N; i++) {
   const at = along(fr, row ? -260 : -25);
   const leave = row ? '10:05' : '10:15', clear = row ? '10:35' : '10:45';
   const mid = along(0.75 + fr * 0.2, -1100);
-  const cape = [24.0700 + (i % 4) * 0.002, 38.1120 - (i % 3) * 0.0015];
+  const cape = [24.0700 + (i % 4) * 0.002, 38.1120 - Math.floor(i / 4) * 0.0015]; // a grid of four by four, one mark to a place
   unit({ id: `ships-${i + 1}`, side: 'persians', name: 'Persian ships', named: false, type: 'galley', echelon: '' }, [
-    { t: '04:30', at, facing: 160, state: 'formed', note: row ? 'At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet.' : 'Beached on Schinias beach. Each mark stands for some 37 of the fleet.' },
+    { t: '04:30', at, facing: 160, ...HULL, state: 'formed', note: row ? 'At anchor off the beach; Hippias anchored the ships (Herodotus 6.107). Each mark stands for some 37 of the fleet.' : 'Beached on Schinias beach. Each mark stands for some 37 of the fleet.' },
+    // The beached ships where the Athenians reach the shore are fought over until they push off.
+    ...(!row && fr < 0.45 ? [{ t: '09:35', at, facing: 160, state: 'engaged', note: 'The Athenians reach the ships, calling for fire (Herodotus 6.113).' }] : []),
     { t: leave, at, facing: 160, state: 'moving', note: 'Pushing off with the men who reached them (Herodotus 6.115).' },
     { t: clear, at: off(at, 450), state: 'moving' },
     { t: '11:15', at: mid, state: 'moving', note: 'Out of the bay, for the island where the Eretrian prisoners were left, then round Sunium for Athens (Herodotus 6.115-116).' },
